@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Spring MVC Hello World
 
 A minimal Spring Web MVC project demonstrating the Model-View-Controller pattern.
@@ -32,3 +33,6 @@ src/main/
 - Java 17
 - JSP + JSTL
 - Maven
+=======
+# Web-Programming-II
+>>>>>>> dcf184c4d2b095b1197cadbd23db7ff9801edf4c
