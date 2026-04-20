@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
 <!DOCTYPE html>
 <html lang="en">
@@ -89,6 +90,16 @@ document.getElementById('registrationForm').addEventListener('submit', function(
     });
 });
 </script>
+=======
+<%@ page contentType="text/html;charset=UTF-8" %>
+<html>
+<body>
+<h2>Register Page</h2>
+
+<p>Welcome! You are logged in.</p>
+
+<a href="logout">Logout</a>
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
 
 </body>
 </html>

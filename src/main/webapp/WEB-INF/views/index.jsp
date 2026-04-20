@@ -1,3 +1,8 @@
+<<<<<<< HEAD
+=======
+INDEX.JSP
+
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
 <!DOCTYPE html>
 <html lang="en">
 <head>

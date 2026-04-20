@@ -5,30 +5,50 @@
                              https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
          version="6.0">
 
+<<<<<<< HEAD
     <!-- Spring DispatcherServlet: Front Controller -->
+=======
+    <!-- Register the DispatcherServlet (Spring's Front Controller) -->
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
     <servlet>
         <servlet-name>dispatcher</servlet-name>
         <servlet-class>org.springframework.web.servlet.DispatcherServlet</servlet-class>
 
+<<<<<<< HEAD
         <!-- Location of Spring configuration -->
+=======
+        <!-- Tell Spring where to find its configuration file -->
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
         <init-param>
             <param-name>contextConfigLocation</param-name>
             <param-value>/WEB-INF/dispatcher-servlet.xml</param-value>
         </init-param>
 
+<<<<<<< HEAD
         <!-- Load on startup -->
         <load-on-startup>1</load-on-startup>
     </servlet>
 
     <!-- Map all requests to DispatcherServlet -->
+=======
+        <!-- Load this servlet when the server starts (not on first request) -->
+        <load-on-startup>1</load-on-startup>
+    </servlet>
+
+    <!-- Map ALL URL patterns to the DispatcherServlet -->
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
     <servlet-mapping>
         <servlet-name>dispatcher</servlet-name>
         <url-pattern>/</url-pattern>
     </servlet-mapping>
 
+<<<<<<< HEAD
     <!-- Optional: Welcome file -->
     <welcome-file-list>
         <welcome-file>index.jsp</welcome-file>
     </welcome-file-list>
 
 </web-app>
+=======
+</web-app>
+>>>>>>> 9af6a54 (Week5/6 Assignmney)

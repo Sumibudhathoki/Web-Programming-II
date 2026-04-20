@@ -1,14 +1,20 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+<<<<<<< HEAD
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 
          https://maven.apache.org/xsd/maven-4.0.0.xsd">
 
+=======
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+                             http://maven.apache.org/maven-v4_0_0.xsd">
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.example</groupId>
     <artifactId>SpringMvcHelloWorld</artifactId>
     <version>1.0-SNAPSHOT</version>
     <packaging>war</packaging>
+<<<<<<< HEAD
 
     <name>SpringMvcHelloWorld</name>
 
@@ -19,12 +25,25 @@
     <dependencies>
 
         <!-- Spring MVC -->
+=======
+    <name>Spring MVC Hello World</name>
+
+    <properties>
+        <java.version>17</java.version>
+        <maven.compiler.source>${java.version}</maven.compiler.source>
+        <maven.compiler.target>${java.version}</maven.compiler.target>
+    </properties>
+
+    <dependencies>
+        <!-- Spring Web MVC - the core framework for building web apps using MVC pattern -->
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
         <dependency>
             <groupId>org.springframework</groupId>
             <artifactId>spring-webmvc</artifactId>
             <version>6.2.10</version>
         </dependency>
 
+<<<<<<< HEAD
         <!-- Spring JDBC -->
         <dependency>
             <groupId>org.springframework</groupId>
@@ -40,6 +59,9 @@
         </dependency>
 
         <!-- Servlet API -->
+=======
+        <!-- Servlet API - provided by the server (Tomcat), not packaged in WAR -->
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
         <dependency>
             <groupId>jakarta.servlet</groupId>
             <artifactId>jakarta.servlet-api</artifactId>
@@ -47,64 +69,124 @@
             <scope>provided</scope>
         </dependency>
 
+<<<<<<< HEAD
         <!-- Jackson JSON -->
+=======
+        <!-- Jackson - JSON serialization/deserialization for @RequestBody/@ResponseBody -->
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
         <dependency>
             <groupId>com.fasterxml.jackson.core</groupId>
             <artifactId>jackson-databind</artifactId>
             <version>2.17.0</version>
         </dependency>
 
+<<<<<<< HEAD
         <!-- Validation -->
+=======
+        <!-- Hibernate Validator - Bean Validation implementation for @Valid annotations -->
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
         <dependency>
             <groupId>org.hibernate.validator</groupId>
             <artifactId>hibernate-validator</artifactId>
             <version>8.0.1.Final</version>
         </dependency>
 
+<<<<<<< HEAD
         <!-- EL dependency for validator -->
+=======
+        <!-- Expression Language - required by Hibernate Validator at runtime -->
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
         <dependency>
             <groupId>org.glassfish.expressly</groupId>
             <artifactId>expressly</artifactId>
             <version>5.0.0</version>
         </dependency>
 
+<<<<<<< HEAD
         <!-- JSTL -->
+=======
+        <!-- JSTL - JSP Standard Tag Library for using EL expressions in JSP views -->
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
         <dependency>
             <groupId>jakarta.servlet.jsp.jstl</groupId>
             <artifactId>jakarta.servlet.jsp.jstl-api</artifactId>
             <version>3.0.0</version>
         </dependency>
+<<<<<<< HEAD
 
+=======
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
         <dependency>
             <groupId>org.glassfish.web</groupId>
             <artifactId>jakarta.servlet.jsp.jstl</artifactId>
             <version>3.0.1</version>
         </dependency>
 
+<<<<<<< HEAD
         <!-- H2 Database -->
+=======
+        <!-- Spring JDBC - for database access using JdbcTemplate -->
+        <dependency>
+            <groupId>org.springframework</groupId>
+            <artifactId>spring-jdbc</artifactId>
+            <version>6.2.10</version>
+        </dependency>
+
+        <!-- H2 Database - lightweight relational database (file-based persistence) -->
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
         <dependency>
             <groupId>com.h2database</groupId>
             <artifactId>h2</artifactId>
             <version>2.2.224</version>
         </dependency>
 
+<<<<<<< HEAD
         <!-- Logging -->
+=======
+        <!-- SLF4J API - logging facade -->
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
         <dependency>
             <groupId>org.slf4j</groupId>
             <artifactId>slf4j-api</artifactId>
             <version>2.0.9</version>
         </dependency>
 
+<<<<<<< HEAD
+=======
+        <!-- Logback - SLF4J implementation, logs to application.log -->
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
         <dependency>
             <groupId>ch.qos.logback</groupId>
             <artifactId>logback-classic</artifactId>
             <version>1.4.14</version>
         </dependency>
 
+<<<<<<< HEAD
+=======
+        <!-- JJWT - JSON Web Token creation/parsing -->
+        <dependency>
+            <groupId>io.jsonwebtoken</groupId>
+            <artifactId>jjwt-api</artifactId>
+            <version>0.12.6</version>
+        </dependency>
+        <dependency>
+            <groupId>io.jsonwebtoken</groupId>
+            <artifactId>jjwt-impl</artifactId>
+            <version>0.12.6</version>
+            <scope>runtime</scope>
+        </dependency>
+        <dependency>
+            <groupId>io.jsonwebtoken</groupId>
+            <artifactId>jjwt-jackson</artifactId>
+            <version>0.12.6</version>
+            <scope>runtime</scope>
+        </dependency>
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
     </dependencies>
 
     <build>
         <finalName>SpringMvcHelloWorld</finalName>
+<<<<<<< HEAD
 
         <plugins>
 
@@ -127,3 +209,22 @@
     </build>
 
 </project>
+=======
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.10.1</version>
+                <configuration>
+                    <release>${java.version}</release>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-war-plugin</artifactId>
+                <version>3.3.2</version>
+            </plugin>
+        </plugins>
+    </build>
+</project>
+>>>>>>> 9af6a54 (Week5/6 Assignmney)

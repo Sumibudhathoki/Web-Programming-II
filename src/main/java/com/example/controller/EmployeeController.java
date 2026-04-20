@@ -1,8 +1,15 @@
 package com.example.controller;
 
+<<<<<<< HEAD
 import com.example.model.Employee;
 import com.example.service.EmployeeService;
 import jakarta.validation.Valid;
+=======
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -20,9 +27,16 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.ResponseBody;
 
+<<<<<<< HEAD
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+=======
+import com.example.model.Employee;
+import com.example.service.EmployeeService;
+
+import jakarta.validation.Valid;
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
 
 /**
  * The Controller handles all incoming HTTP requests from the browser or API clients.
@@ -153,6 +167,11 @@ public class EmployeeController {
             logger.error("Database error while creating employee: {}", e.getMessage(), e);
             Map<String, Object> response = new HashMap<>();
             response.put("status", "error");
+<<<<<<< HEAD
+=======
+
+            
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
             response.put("message", "Failed to register employee. Database error.");
             return ResponseEntity.status(500).body(response);  // Return 500 Internal Server Error
         }

@@ -88,7 +88,11 @@ You need two things installed before running the project:
 3. Make the script executable (first time only):
    ```
    chmod +x run.sh
+<<<<<<< HEAD
    ```
+=======
+   ```,
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
 4. Run it:
    ```
    ./run.sh

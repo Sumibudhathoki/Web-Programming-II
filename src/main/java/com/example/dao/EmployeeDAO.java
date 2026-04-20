@@ -1,9 +1,16 @@
 package com.example.dao;
 
+<<<<<<< HEAD
 import com.example.dto.EmployeeDTO;
 
 import java.util.List;
 
+=======
+import java.util.List;
+
+import com.example.dto.EmployeeDTO;
+
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
 /**
  * DAO (Data Access Object) Interface for Employee database operations.
  *

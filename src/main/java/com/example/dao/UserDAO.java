@@ -2,6 +2,7 @@ package com.example.dao;
 
 import com.example.dto.UserDTO;
 
+<<<<<<< HEAD
 import java.util.List;
 
 /**
@@ -34,3 +35,15 @@ public interface UserDAO {
     // DELETE user by ID (returns true if deleted, false if not found)
     boolean delete(Long id);
 }
+=======
+/**
+ * Interface defining database operations for user accounts.
+ * See AUTHENTICATION_DOCUMENTATION.md for full details.
+ */
+public interface UserDAO {
+
+    UserDTO save(UserDTO user);
+
+    UserDTO findByUsername(String username);
+}
+>>>>>>> 9af6a54 (Week5/6 Assignmney)

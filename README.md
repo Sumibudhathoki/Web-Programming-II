@@ -1,4 +1,7 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
 # Spring MVC Hello World
 
 A minimal Spring Web MVC project demonstrating the Model-View-Controller pattern.
@@ -33,6 +36,9 @@ src/main/
 - Java 17
 - JSP + JSTL
 - Maven
+<<<<<<< HEAD
 =======
 # Web-Programming-II
 >>>>>>> dcf184c4d2b095b1197cadbd23db7ff9801edf4c
+=======
+>>>>>>> 9af6a54 (Week5/6 Assignmney)

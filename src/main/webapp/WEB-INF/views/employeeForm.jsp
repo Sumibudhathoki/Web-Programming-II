@@ -38,6 +38,14 @@
 </head>
 <body>
     <div class="card">
+<<<<<<< HEAD
+=======
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+            <span style="font-size: 0.9rem; color: #555;">Logged in as <strong>${sessionScope.loggedInUser}</strong></span>
+            <a href="${pageContext.request.contextPath}/logout" style="font-size: 0.9rem; color: #d32f2f;">Logout</a>
+        </div>
+
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
         <h1>Employee Registration</h1>
 
         <div id="successBanner" class="success-banner"></div>
@@ -87,11 +95,21 @@
                 position: document.getElementById('position').value
             };
 
+<<<<<<< HEAD
             // Send JSON to the API endpoint
             fetch('${pageContext.request.contextPath}/api/register', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json'
+=======
+            // Send JSON to the JWT-protected API endpoint.
+            // The token was generated during login and stored in the session.
+            fetch('${pageContext.request.contextPath}/api/register', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Authorization': 'Bearer ${sessionScope.jwtToken}'
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
                 },
                 body: JSON.stringify(data)
             })
@@ -131,4 +149,8 @@
         });
     </script>
 </body>
+<<<<<<< HEAD
 </html>
+=======
+</html>
+>>>>>>> 9af6a54 (Week5/6 Assignmney)

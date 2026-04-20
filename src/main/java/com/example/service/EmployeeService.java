@@ -1,14 +1,26 @@
 package com.example.service;
 
+<<<<<<< HEAD
 import com.example.dao.EmployeeDAO;
 import com.example.dto.EmployeeDTO;
 import com.example.model.Employee;
+=======
+import java.util.ArrayList;
+import java.util.List;
+
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Service;
 
+<<<<<<< HEAD
 import java.util.ArrayList;
 import java.util.List;
+=======
+import com.example.dao.EmployeeDAO;
+import com.example.dto.EmployeeDTO;
+import com.example.model.Employee;
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
 
 /**
  * The Service layer sits between the Controller and the DAO.

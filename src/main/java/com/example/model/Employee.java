@@ -1,5 +1,6 @@
 package com.example.model;
 
+<<<<<<< HEAD
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Pattern;
@@ -38,6 +39,19 @@ public class Employee {
     }
 
     // Constructor with all fields (except id, which is auto-generated)
+=======
+public class Employee {
+
+    private Long id; // 🔹 Add this field
+    private String name;
+    private String email;
+    private String contactNumber;
+    private String position;
+
+    public Employee() {
+    }
+
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
     public Employee(String name, String email, String contactNumber, String position) {
         this.name = name;
         this.email = email;
@@ -45,7 +59,11 @@ public class Employee {
         this.position = position;
     }
 
+<<<<<<< HEAD
     // Getters and Setters — used by Spring and Jackson to read/write field values
+=======
+    // ================= GETTERS AND SETTERS =================
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
 
     public Long getId() {
         return id;
@@ -86,4 +104,8 @@ public class Employee {
     public void setPosition(String position) {
         this.position = position;
     }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 9af6a54 (Week5/6 Assignmney)

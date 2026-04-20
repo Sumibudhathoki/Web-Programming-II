@@ -45,7 +45,11 @@ public class HelloController {
      */
     @GetMapping("/")
     public String home() {
+<<<<<<< HEAD
         return "redirect:/hello";
+=======
+        return "redirect:/login";
+>>>>>>> 9af6a54 (Week5/6 Assignmney)
     }
 
     /**
